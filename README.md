@@ -7,7 +7,7 @@ A high-performance Discord security and moderation bot built to protect servers 
 ## Credits
 
 - **Base Bot** — [satyansh_32](https://dsc.gg/ratiogg)
-- **Updated & Modified by** — itsfizys
+- **Updated & Modified by** — shinoholic
 - **Support Server** — [discord.gg/aerox](https://discord.gg/aerox)
 
 ---
