@@ -81,7 +81,7 @@ module.exports = {
                 .addSeparatorComponents(sep())
                 .addTextDisplayComponents(
                     new TextDisplayBuilder().setContent(
-                        `Hey there! ${client.emoji.automod}\nWelcome to **AeroX Security** — your all-in-one server protection bot.\nUse the dropdown below to explore commands by category, or hit **All Commands** for a full overview.`
+                        `Hey there! ${client.emoji.automod}\nWelcome to **LegitHost Security Bot** — your all-in-one server protection bot.\nUse the dropdown below to explore commands by category, or hit **All Commands** for a full overview.`
                     )
                 )
                 .addSeparatorComponents(sep())
