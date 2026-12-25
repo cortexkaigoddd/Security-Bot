@@ -1,4 +1,4 @@
-# AeroX Security Bot
+# LegitHost Security Bot
 
 A high-performance Discord security and moderation bot built to protect servers from nuking, raiding, spam, and other threats — with blazing-fast response times and automatic recovery.
 
